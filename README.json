@@ -118,7 +118,7 @@
                 "open_issues": 22,
                 "owner": "ruiqimao",
                 "repo": "keyboard-pcb-guide",
-                "stars": 4992,
+                "stars": 4993,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:36:09.822Z"
@@ -252,7 +252,7 @@
                 "open_issues": 0,
                 "owner": "way2pramil",
                 "repo": "awesome-kicad-projects",
-                "stars": 233,
+                "stars": 234,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -441,7 +441,7 @@
             "open_issues": 11,
             "owner": "embedded-boston",
             "repo": "awesome-embedded-systems",
-            "stars": 1041,
+            "stars": 1042,
             "topics": []
           },
           "first_seen": "2026-08-28T14:36:09.822Z"
@@ -646,7 +646,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T10:54:44.893Z",
+    "last_updated": "2026-11-29T11:01:21.142Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome resources for Electronic Engineers and hobbyists",
