@@ -19,7 +19,7 @@
             "open_issues": 3,
             "owner": "upb-lea",
             "repo": "Inkscape_electric_Symbols",
-            "stars": 596,
+            "stars": 597,
             "topics": [
               "electric-circuits",
               "electrical-circuits",
@@ -118,7 +118,7 @@
                 "open_issues": 22,
                 "owner": "ruiqimao",
                 "repo": "keyboard-pcb-guide",
-                "stars": 4997,
+                "stars": 4998,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:36:09.822Z"
@@ -136,10 +136,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-13T09:54:15Z",
-                "open_issues": 50,
+                "open_issues": 51,
                 "owner": "openscopeproject",
                 "repo": "InteractiveHtmlBom",
-                "stars": 4664,
+                "stars": 4670,
                 "topics": [
                   "action-plugin",
                   "bom-tool",
@@ -191,11 +191,11 @@
                 "id": 246344800,
                 "language": "Python",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-27T14:12:14Z",
+                "last_commit": "2026-12-01T16:09:00Z",
                 "open_issues": 24,
                 "owner": "INTI-CMNB",
                 "repo": "KiBot",
-                "stars": 767,
+                "stars": 768,
                 "topics": [
                   "3d-models",
                   "automation",
@@ -252,7 +252,7 @@
                 "open_issues": 0,
                 "owner": "way2pramil",
                 "repo": "awesome-kicad-projects",
-                "stars": 233,
+                "stars": 253,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -289,7 +289,7 @@
                 "open_issues": 10,
                 "owner": "sparkfun",
                 "repo": "SparkFun-Eagle-Libraries",
-                "stars": 1816,
+                "stars": 1817,
                 "topics": [
                   "eagle-cad",
                   "eagle-library",
@@ -410,11 +410,11 @@
             "id": 441230859,
             "language": null,
             "license": "CC0-1.0",
-            "last_commit": "2026-10-14T09:23:03Z",
-            "open_issues": 9,
+            "last_commit": "2026-11-30T16:01:15Z",
+            "open_issues": 5,
             "owner": "delftopenhardware",
             "repo": "awesome-open-hardware",
-            "stars": 1136,
+            "stars": 1138,
             "topics": [
               "awesome",
               "awesome-list",
@@ -500,7 +500,7 @@
             "open_issues": 1,
             "owner": "cajt",
             "repo": "list_of_robot_electronics",
-            "stars": 472,
+            "stars": 473,
             "topics": [
               "bot",
               "curated-list",
@@ -578,7 +578,7 @@
             "open_issues": 1,
             "owner": "upb-lea",
             "repo": "awesome-open-source-power-electronics",
-            "stars": 395,
+            "stars": 396,
             "topics": [
               "awesome-lists",
               "open-source",
@@ -646,7 +646,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T12:22:51.484Z",
+    "last_updated": "2026-12-01T19:56:34.670Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome resources for Electronic Engineers and hobbyists",
@@ -654,11 +654,11 @@
       "id": 64177015,
       "language": null,
       "license": "CC0-1.0",
-      "last_commit": "2026-10-12T13:41:09Z",
+      "last_commit": "2026-11-30T14:01:07Z",
       "open_issues": 40,
       "owner": "kitspace",
       "repo": "awesome-electronics",
-      "stars": 8410,
+      "stars": 8416,
       "topics": [
         "altium",
         "awesome",
@@ -670,7 +670,7 @@
         "pcb"
       ]
     },
-    "original_repository_sha": "c26fbef5b21b0c381d11292e50597333a1c75c79",
+    "original_repository_sha": "090e2bef1842c40c3585b171cb5d584dc1e562dc",
     "enhanced_repository": "enhansome/enhansome-electronics",
     "enhanced_repository_description": null,
     "title": "Awesome Electronics with stars"
